@@ -44,6 +44,10 @@ Jedes Spiel hat auf seinem Startbildschirm einen **Teilen**-Knopf. Er zeigt eine
 QR-Code, den die Schülerinnen und Schüler mit der Tablet-Kamera scannen – das Spiel öffnet
 sich dann direkt auf ihrem Gerät. Der Code wird offline erzeugt, ohne Internetdienst.
 
+Dasselbe geht aus der **Übersicht heraus**, ohne das Spiel zu öffnen: Jede Karte hat neben
+„Spiel öffnen“ und „Details“ einen kleinen **QR-Knopf**, und im Detail-Fenster steht er als
+**Teilen** daneben. Der Code zeigt dann auf genau dieses Spiel.
+
 Wird die Seite über GitHub Pages aufgerufen, zeigt der Code auf genau diese Adresse. Beim
 Öffnen einer lokalen Datei nimmt er stattdessen die veröffentlichte Fassung unter
 `https://mauthier-bit.github.io/Spiele-Suite/`; über „Adresse ändern“ lässt sich das im
