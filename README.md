@@ -22,6 +22,8 @@ Bewegungserkennung ihr Modell beim Start nachlädt.
 | [Galgenmännchen](galgenmaennchen.html) | 5 – 13 | 475 Fachbegriffe aus dem LehrplanPLUS erraten | ganze Klasse, allein oder zwei Teams |
 | [Mathe-Tabu](mathe-tabu.html) | 5 – 13 | Fachbegriffe versprachlichen | Erklärspiel, zwei Teams |
 | [Physik-Tabu](physik-tabu.html) | 7 – 13 | physikalische Fachbegriffe versprachlichen | Erklärspiel, zwei Teams |
+| [Just Mathe](just-mathe.html) | 5 – 13 | Fachbegriffe auf ein einziges Hinweiswort bringen | kooperativ, 3 – 8 Mitspielende |
+| [Just Physik](just-physik.html) | 7 – 13 | dasselbe mit den Physik-Begriffen des Lehrplans | kooperativ, 3 – 8 Mitspielende |
 | [MotionTrace](motiontrace.html) | ab 8 | Funktionsgraphen vor der Kamera nachlaufen (braucht Kamera und Internet) | Battle zu zweit |
 | [Bewegungsdiagramme](bewegungsdiagramme.html) | ab 8 | Ort, Geschwindigkeit, Beschleunigung – Zielkurve nachfahren | Battle zu zweit am iPad |
 | [Koordinaten-Schatzsuche](Koordinaten-Schatzsuche.html) | 5 | Punkte ablesen und eintragen, Schritt für Schritt zum Schatz | Rätsel, allein oder zu zweit |
