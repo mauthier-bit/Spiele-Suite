@@ -1,6 +1,6 @@
 # Spiele-Suite – Mathematik & Physik
 
-Zweiundzwanzig Unterrichtsspiele für das iPad, zusammengefasst auf einer Startseite.
+Fünfundzwanzig Unterrichtsspiele für das iPad, zusammengefasst auf einer Startseite.
 Alle Spiele sind **einzelne HTML-Dateien ohne externe Abhängigkeiten**: kein Server,
 keine Anmeldung, keine Internetverbindung nötig. Einmal geladen, laufen sie offline.
 Einzige Ausnahme ist **MotionTrace**: Es braucht Kamera und Internet, weil die
@@ -36,6 +36,7 @@ Bewegungserkennung ihr Modell beim Start nachlädt.
 | [Superhirn](superhirn.html) | ab 5 | Mastermind: logisches Schließen, Zählprinzip | Rätsel, allein, zu zweit oder Klasse |
 | [Schiffe versenken](schiffe-versenken-koordinaten.html) | 5 | Koordinaten setzen und ablesen | Duell zu zweit oder gegen den Computer |
 | [Raumschiffe versenken](raumschiffe-versenken.html) | Oberstufe | räumliches Koordinatensystem, Punkte und Vektoren | Duell zu zweit oder gegen den Computer |
+| [Geobrett-Rallye](geobrett-rallye.html) | 5 – 9 | Figuren am Geobrett spannen: Vierecksarten, Dreiecke, Symmetrie, Flächeninhalt | Rätsel, allein am iPad |
 
 Die Startseite beschreibt jedes Spiel ausführlich und lässt sich nach Fach,
 Jahrgangsstufe und Spielform filtern.
